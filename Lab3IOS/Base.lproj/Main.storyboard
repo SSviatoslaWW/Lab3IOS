@@ -16,7 +16,7 @@
                         <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Rgx-Df-k9m">
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="Rgx-Df-k9m">
                                 <rect key="frame" x="40" y="164" width="322" height="117"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="117" id="lh8-cq-5oL"/>
@@ -90,6 +90,10 @@
                             <constraint firstItem="Ae5-IW-fi9" firstAttribute="top" secondItem="Rgx-Df-k9m" secondAttribute="bottom" constant="28" id="y2C-cN-kyp"/>
                         </constraints>
                     </view>
+                    <connections>
+                        <outlet property="FirstnameTextFaild" destination="qgg-iR-qE8" id="r5I-fJ-4Ap"/>
+                        <outlet property="LastnameTextFaild" destination="hCC-T9-Nz2" id="dOC-uk-BSC"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
@@ -97,6 +101,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="Image" width="612" height="531"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>

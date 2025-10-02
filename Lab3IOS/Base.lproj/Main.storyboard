@@ -60,6 +60,9 @@
                                 <rect key="frame" x="240" y="623" width="61" height="35"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="Save"/>
+                                <connections>
+                                    <action selector="SaveButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="teJ-v0-UNs"/>
+                                </connections>
                             </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
@@ -93,6 +96,7 @@
                     <connections>
                         <outlet property="FirstnameTextFaild" destination="qgg-iR-qE8" id="r5I-fJ-4Ap"/>
                         <outlet property="LastnameTextFaild" destination="hCC-T9-Nz2" id="dOC-uk-BSC"/>
+                        <outlet property="ValueSwich" destination="S9L-xu-I7L" id="Ur5-RY-l2w"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>

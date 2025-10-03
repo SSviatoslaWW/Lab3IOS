@@ -7,6 +7,7 @@
 
 import Foundation
 
+//myclass
 class User {
     private var firstName: String
     private var lastName: String
